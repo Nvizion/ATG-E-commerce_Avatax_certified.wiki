@@ -6,10 +6,10 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
 
 # Development Specs
 
-* ATG 10.1 or higher
-* JDK 1.6.0_18 or higher 
-* JBoss-5.1.0.GA or higher
-* Oracle11/10
+* **ATG** 10.1 or higher
+* **JDK** 1.6.0_18 or higher 
+* **JBoss**-5.1.0.GA or higher
+* **Oracle** 10 or higher
 
 
 # Installation Steps for Avalara Tax integrator with ATG E-Commerce 
@@ -18,7 +18,7 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
 **accountNumber**= Account number given by Avalara.<br>
 **licenseKey**= licenseKey  number given by Avalara.
 <br/><br>
-![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/avalara connection utility.png)
+
  * 	Include AvalaraTax and AvalaraTaxConnector Integration modules as the last config layer while building the application. Eg: build script needs to update to include these modules.
  *	Run all the DB scripts in your database which are provided in DBScripts folder as per the schema name.
 Scripts under ATGCORE folder in DBScripts folder– run in your ATG Core schema.
@@ -34,3 +34,6 @@ Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
  *	Include **CSRAvalaraTax** and **CSRAvalaraTaxConnector** Integration modules as the last config layer while building the application. (Build script might need to be updated to include these modules.)
  *	Deploy the EAR file in the server and start the CSC application.
  *      Navigate through your CSC interface and see tax is calculated from Avalara for return orders and update orders, you can also verify the tax in Avalara tax admin console.
+
+#Congiguration Details for AvalaraConnectionUtility
+![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/avalara connection utility.png)
