@@ -10,10 +10,10 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
 
 
 # Installation Steps for Avalara Tax integrator for ATG E-Commerce 
- *  	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.
+ *  	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (e.g. ATG/ATG10.1) directory.
  *	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
 **accountNumber**= Account number given by Avalara.<br>
-licenseKey= licenseKey  number given by Avalara.
+**licenseKey**= licenseKey  number given by Avalara.
  * 	Include AvalaraTax and AvalaraTaxConnector Integration modules as the last config layer while building the application. Eg: build script needs to update to include these modules.
  *	Run all the DB scripts in your database which are provided in DBScripts folder as per the schema name.
 Scripts under ATGCORE folder in DBScripts folder– run in your ATG Core schema.
