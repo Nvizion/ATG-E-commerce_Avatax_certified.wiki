@@ -22,7 +22,7 @@ Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
 ## Steps for Avalara Tax integrator for ATG application with customizations :
  *	Copy the “AvalaraTax”  integrator module under ATG_ROOT (ATG/ATG10.1) directory.
  *	Change your account information details which are given by Avalara, in /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility  component .
-accountNumber   -- Account number given by Avalara.
+accountNumber   -- Account number given by Avalara.<br>
 licenseKey  --  licenseKey  number given by Avalara.
  *	Create or Update the below mentioned component’s properties to make use of the AvalaraTax Integration module in your customized (current) module.
 
