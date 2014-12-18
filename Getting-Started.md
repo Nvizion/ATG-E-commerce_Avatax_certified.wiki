@@ -28,7 +28,6 @@ licenseKey  --  licenseKey  number given by Avalara.
 
        *  /config/atg/commerce/order/processor/VerifyOrderAddresses
   addressVerificationProcessor=/atg/commerce/payment/AvalaraAddressVerificationProcessor
-
        *  /config/atg/commerce/pricing/calculators/TaxProcessorTaxCalculator
   $class=com.avalara.tax.integration.AvalaraTaxProcessTaxCalculator
   taxProcessor=/atg/commerce/payment/AvalaraTaxProcessor
