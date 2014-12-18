@@ -13,8 +13,8 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
 
 
 # Installation Steps for Avalara Tax integrator with ATG E-Commerce 
- *  	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (e.g. ATG/ATG10.1) directory.
- *	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
+ *  	Copy the “**AvalaraTax**”, “**AvalaraTaxConnector**” integrator modules under ATG_ROOT (e.g. ATG/ATG10.1) directory.
+ *	Change your account information details which are given by Avalara, in  **/config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility** component.
 **accountNumber**= Account number given by Avalara.<br>
 **licenseKey**= licenseKey  number given by Avalara.
 <br/><br>
@@ -26,4 +26,11 @@ Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
  *      Deploy the EAR file in the server and start the ATG application.
  *      Navigate through your application and see the tax is calculated for order from Avalara, you can also verify the tax in Avalara tax admin console.
 
-# Installation Steps for Avalara Tax integrator for ATG E-Commerce 
+# Installation Steps for Avalara Tax integrator for ATG E-Commerce CSC
+ *	Copy the “**CSRAvalaraTax**”, “**CSRAvalaraTaxConnector**” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.
+ *	Change your account information details which are given by Avalara, in **/config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility** component.
+**accountNumber**=Account number given by Avalara<br>
+**licenseKey**=licenseKey  number given by Avalara
+ *	Include **CSRAvalaraTax** and **CSRAvalaraTaxConnector** Integration modules as the last config layer while building the application. (Build script might need to be updated to include these modules.)
+ *	Deploy the EAR file in the server and start the CSC application.
+Navigate through your CSC interface and see tax is calculated from Avalara for return orders and update orders, you can also verify the tax in Avalara tax admin console.
