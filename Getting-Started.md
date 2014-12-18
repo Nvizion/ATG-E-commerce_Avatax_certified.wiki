@@ -21,6 +21,7 @@ Scripts under ATGCORE folder in DBScripts folder– run in your ATG Core schema.
 Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
  *      Deploy the EAR file in the server and start the ATG application.
  *      Navigate through your application and see the tax is calculated for order from Avalara, you can also verify the tax in Avalara tax admin console.
+
 ## Installation Steps for Avalara Tax integrator for ATG E-Commerce CSC
  *	Copy the “**CSRAvalaraTax**”, “**CSRAvalaraTaxConnector**” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.
  *	Change your account information details which are given by Avalara, in **/config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility** component.
