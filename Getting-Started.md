@@ -8,9 +8,8 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
 * JBoss-5.1.0.GA or higher
 * Oracle11/10
 
-# Installation
 
-## Steps for Avalara Tax integrator for ATG E-Commerce 
+# Installation Steps for Avalara Tax integrator for ATG E-Commerce 
  *  	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.
  *	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
 accountNumber   -- Account number given by Avalara.<br>
