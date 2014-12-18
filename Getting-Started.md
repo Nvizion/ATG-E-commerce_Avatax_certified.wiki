@@ -1,7 +1,8 @@
+![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/1.png)
+<br>
 # Overview
 The Avalara Tax Integration with ATG was developed by the Nvizion team to integrate Avalara’s tax API with the ATG e-Commerce solution. This implementation has been certified by the Avalara team to work with their tax software solution.
-<br/>
-![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/1.png)
+
 
 # Development Specs
 
