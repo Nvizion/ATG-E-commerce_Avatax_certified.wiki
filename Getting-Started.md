@@ -10,7 +10,7 @@ ATG 10.1 or higher, jdk1.6.0_18 or higher, jboss-5.1.0.GA or higher, Oracle11/10
 ## Steps for Avalara Tax integrator for ATG application with no customizations :
  *  	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.
  *	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
-accountNumber   -- Account number given by Avalara.
+accountNumber   -- Account number given by Avalara.<br>
 licenseKey  --  licenseKey  number given by Avalara.
  * 	Include AvalaraTax and AvalaraTaxConnector Integration modules as the last config layer while building the application. Eg: build script needs to update to include these modules.
  *	Run all the DB scripts in your database which are provided in DBScripts folder as per the schema name.
