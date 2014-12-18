@@ -33,4 +33,4 @@ Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
 **licenseKey**=licenseKey  number given by Avalara
  *	Include **CSRAvalaraTax** and **CSRAvalaraTaxConnector** Integration modules as the last config layer while building the application. (Build script might need to be updated to include these modules.)
  *	Deploy the EAR file in the server and start the CSC application.
-Navigate through your CSC interface and see tax is calculated from Avalara for return orders and update orders, you can also verify the tax in Avalara tax admin console.
+ *      Navigate through your CSC interface and see tax is calculated from Avalara for return orders and update orders, you can also verify the tax in Avalara tax admin console.
