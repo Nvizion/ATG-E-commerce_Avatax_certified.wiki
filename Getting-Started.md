@@ -26,5 +26,5 @@ accountNumber   -- Account number given by Avalara.
 licenseKey  --  licenseKey  number given by Avalara.
  *	Create or Update the below mentioned component’s properties to make use of the AvalaraTax Integration module in your customized (current) module.
 
- **    config/atg/commerce/order/processor/VerifyOrderAddresses
-      addressVerificationProcessor=/atg/commerce/payment/AvalaraAddressVerificationProcessor
+ -          config/atg/commerce/order/processor/VerifyOrderAddresses
+            addressVerificationProcessor=/atg/commerce/payment/AvalaraAddressVerificationProcessor
