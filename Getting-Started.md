@@ -8,7 +8,7 @@ ATG 10.1 or higher, jdk1.6.0_18 or higher, jboss-5.1.0.GA or higher, Oracle11/10
 # Installation
 
 ## Steps for ATG application with no customizations :
- 1. 	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.*
- 2.	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
+ *  	Copy the “AvalaraTax”, “AvalaraTaxConnector” integrator modules under ATG_ROOT (ATG/ATG10.1) directory.*
+ *	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
 accountNumber   -- Account number given by Avalara.
 licenseKey  --  licenseKey  number given by Avalara.
