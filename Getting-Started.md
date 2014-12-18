@@ -3,10 +3,10 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
 
 # Development Specs
 
-    * ATG 10.1 or higher
-    * JDK 1.6.0_18 or higher 
-    * JBoss-5.1.0.GA or higher
-    * Oracle11/10
+* ATG 10.1 or higher
+* JDK 1.6.0_18 or higher 
+* JBoss-5.1.0.GA or higher
+* Oracle11/10
 
 # Installation
 
