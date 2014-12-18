@@ -1,5 +1,7 @@
 # Overview
 The Avalara Tax Integration with ATG was developed by the Nvizion team to integrate Avalara’s tax API with the ATG e-Commerce solution. This implementation has been certified by the Avalara team to work with their tax software solution.
+<br/>
+![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/1.png)
 
 # Development Specs
 
@@ -14,7 +16,7 @@ The Avalara Tax Integration with ATG was developed by the Nvizion team to integr
  *	Change your account information details which are given by Avalara, in  /config/com/Avalara/tax/integration/utils/AvalaraConnectionUtility component.
 **accountNumber**= Account number given by Avalara.<br>
 **licenseKey**= licenseKey  number given by Avalara.
-<br/>
+<br/><br>
 ![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/avalara connection utility.png)
  * 	Include AvalaraTax and AvalaraTaxConnector Integration modules as the last config layer while building the application. Eg: build script needs to update to include these modules.
  *	Run all the DB scripts in your database which are provided in DBScripts folder as per the schema name.
