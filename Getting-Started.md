@@ -25,4 +25,4 @@ Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
 accountNumber   -- Account number given by Avalara.
 licenseKey  --  licenseKey  number given by Avalara.
  *	Create or Update the below mentioned component’s properties to make use of the AvalaraTax Integration module in your customized (current) module.
-        * config/atg/commerce/order/processor/VerifyOrderAddresses
+        *   config/atg/commerce/order/processor/VerifyOrderAddresses
