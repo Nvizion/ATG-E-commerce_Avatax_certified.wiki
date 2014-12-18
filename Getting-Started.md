@@ -32,5 +32,5 @@ Scripts under ATGCATA folder in DBScripts folder - run under catalog schema.
 
 * Navigate through your CSC interface and see tax is calculated from Avalara for return orders & update orders, you can also verify the tax in Avalara tax admin console.      
 
- ##### Provide the Avalara account details in the AvalaraConnectionUtility file to make the integration as execpted <br>
+##### Provide the Avalara account details in the AvalaraConnectionUtility file to make the integration as execpted <br>
 ![](https://github.com/Nvizion/ATG-E-commerce_Avatax_certified/blob/master/images/avalara connection utility.png)
