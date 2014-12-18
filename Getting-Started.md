@@ -34,3 +34,10 @@ licenseKey  --  licenseKey  number given by Avalara.
   calculateTaxByShipping=false
   billingAddressPropertyName=billingAddress
 
+ *	Merge the repository messaging and pipeline definition files from AvalaraTax module to your customized module. List of definition files need to be merged are mentioned below :+1: 
+     *	/config/atg/commerce/catalog/custom/ customCatalog.xml
+     *	/config/atg/commerce/order/orderrepository.xml
+     *	/config/atg/dynamo/messaging/dynamoMessagingSystem.xml
+     *  /config/atg/commerce/commercepipeline.xml
+
+
